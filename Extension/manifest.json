@@ -1,0 +1,7 @@
+{
+ "name":"CircuitEDA",
+ "author":"CircuitLAB.id",
+ "version":"2.0.1",
+ "description":"Independent tools for EasyEDA Standard. Ribbon, +12V, PCB outline, inverted text, STEP export, Pro import and custom themes.",
+ "scripts":["extension.js"]
+}

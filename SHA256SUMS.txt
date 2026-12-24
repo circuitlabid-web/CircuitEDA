@@ -1,0 +1,3 @@
+529e79f1991cff6710e763064b7e63b6aa484ffcc135a873c3d99610d048f400  CircuitEDA-2.0.1-Extension-STD.zip
+ebdba7043e956f8d8810f384795e368d73968b63fc99fe15883aacdd6c7e5207  Extension/manifest.json
+ab8cd7798a19d5246e2d59adb62372be64087e1367e01013e5e4f09c54fa9a5e  Extension/extension.js
